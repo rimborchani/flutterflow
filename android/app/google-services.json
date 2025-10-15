@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "187752534181",
+    "project_id": "workshop-ftq0mu",
+    "storage_bucket": "workshop-ftq0mu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187752534181:android:de9780362bb54da8f77d4c",
+        "android_client_info": {
+          "package_name": "com.mycompany.workshop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "187752534181-lh3p8mvimlqvp8ndbs5m7adf7f25r7gh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNd3nsQuZO8UHGEhSb-pw0q2_ClmsTvq4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "187752534181-lh3p8mvimlqvp8ndbs5m7adf7f25r7gh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "187752534181-37a3ptd5jm2vr1mspve68e0rrlcva4m5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.workshop"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
